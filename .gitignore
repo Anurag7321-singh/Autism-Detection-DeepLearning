@@ -1,0 +1,27 @@
+# Dataset
+dataset/
+eye_crops/
+
+# Weights
+weights/
+*.pth
+
+# Results
+results/
+gradcam_results/
+logs/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Environment
+venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
