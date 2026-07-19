@@ -1,4 +1,4 @@
-# 🧠 Autism Detection using Deep Learning & Explainable AI
+# Autism Detection using Deep Learning & Explainable AI
 
 A deep learning-based medical imaging project for **Autism Spectrum Disorder (ASD) detection** using facial images.
 
@@ -14,20 +14,20 @@ The goal is to build a reliable and interpretable ASD screening system.
 
 ---
 
-# 🚀 Features
+# Features
 
-* ✅ Multiple Deep Learning Architectures
-* ✅ CNN vs Transformer Benchmarking
-* ✅ Weighted Ensemble Learning
-* ✅ Explainable AI using Grad-CAM
-* ✅ Local (Eye-based) vs Global (Full-face) Analysis
-* ✅ MediaPipe Eye Region Extraction
-* ✅ Medical Screening Focus (FN Reduction)
-* ✅ High Accuracy with Strong Generalization
+* Multiple Deep Learning Architectures
+* CNN vs Transformer Benchmarking
+* Weighted Ensemble Learning
+* Explainable AI using Grad-CAM
+* Local (Eye-based) vs Global (Full-face) Analysis
+* MediaPipe Eye Region Extraction
+* Medical Screening Focus (FN Reduction)
+* High Accuracy with Strong Generalization
 
 ---
 
-# 📊 Model Performance
+# Model Performance
 
 | Model           | Test Accuracy |
 | --------------- | ------------- |
@@ -41,7 +41,7 @@ The goal is to build a reliable and interpretable ASD screening system.
 
 ---
 
-# 🏆 Final Ensemble (v1)
+# Final Ensemble (v1)
 
 ## Models Used
 
@@ -62,14 +62,14 @@ Final_Probability =
 
 ## Final Results
 
-* ✅ Accuracy: **99.07%**
-* ✅ F1 Score: **0.9907**
-* ✅ AUC-ROC: **0.9995**
-* ✅ False Negatives (FN): **0**
+* Accuracy: **99.07%**
+* F1 Score: **0.9907**
+* AUC-ROC: **0.9995**
+* False Negatives (FN): **0**
 
 ---
 
-# 🔍 Explainable AI (Grad-CAM)
+# Explainable AI (Grad-CAM)
 
 Grad-CAM was used to analyze which facial regions different models focus on.
 
@@ -87,7 +87,7 @@ Different architectures learn different facial representations, motivating the e
 
 ---
 
-# 👁️ Local vs Global Modeling
+#  Local vs Global Modeling
 
 ## Global Models
 
@@ -107,7 +107,7 @@ Eye-focused models trained on cropped eye regions:
 
 ---
 
-# 👁️ Eye Experiment
+#  Eye Experiment
 
 Eye regions were extracted using **MediaPipe Face Mesh** landmarks.
 
@@ -125,7 +125,7 @@ Eye regions were extracted using **MediaPipe Face Mesh** landmarks.
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 * Python
 * PyTorch
@@ -138,7 +138,7 @@ Eye regions were extracted using **MediaPipe Face Mesh** landmarks.
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```bash
 Auti_Detect/
@@ -163,7 +163,7 @@ Auti_Detect/
 
 ---
 
-# 📈 Research Contributions
+#  Research Contributions
 
 * Comparative benchmarking of CNN and Transformer architectures for ASD detection
 * Feature-guided ensemble design using Grad-CAM
@@ -173,7 +173,7 @@ Auti_Detect/
 
 ---
 
-# 🔮 Future Work
+#  Future Work
 
 * Integration with clinical questionnaire datasets (AQ-10)
 * ASD severity/stage prediction
@@ -182,13 +182,13 @@ Auti_Detect/
 
 ---
 
-# 📜 License
+#  License
 
 This project is intended for academic and research purposes only.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Anurag Pratap Singh**
 B.Tech CSE (AI & ML)
